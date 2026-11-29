@@ -38,13 +38,13 @@ export default function SetupScreen({ onStart }: SetupScreenProps) {
           <h2 id="mode-title">1. Elige la modalidad</h2>
           <p>Selecciona uno de los dos juegos. Cada uno tiene sus propias preguntas y evaluaciones.</p>
           <div className="quest-mode-grid">
-            <a data-testid="mode-general" href="?track=general" className={'quest-mode-option' + (track === 'general' ? ' active' : '')} aria-current={track === 'general' ? 'true' : undefined}>
+            <a data-testid="mode-general" href="?track=general&hubLang=es" className={'quest-mode-option' + (track === 'general' ? ' active' : '')} aria-current={track === 'general' ? 'true' : undefined}>
               <span className="quest-mode-label">MODALIDAD 1</span>
               <strong>Sostenibilidad general</strong>
               <span>Ecodiseño, operaciones, circularidad, suministro, gobernanza y riesgos.</span>
               <span className="quest-mode-cta">{track === 'general' ? '✓ Seleccionada' : 'Elegir esta modalidad →'}</span>
             </a>
-            <a data-testid="mode-climate" href="?track=climate" className={'quest-mode-option climate' + (track === 'climate' ? ' active' : '')} aria-current={track === 'climate' ? 'true' : undefined}>
+            <a data-testid="mode-climate" href="?track=climate&hubLang=es" className={'quest-mode-option climate' + (track === 'climate' ? ' active' : '')} aria-current={track === 'climate' ? 'true' : undefined}>
               <span className="quest-mode-label">MODALIDAD 2</span>
               <strong>Adaptación climática</strong>
               <span>Riesgos físicos, resiliencia del producto, diseño, operaciones y fenómenos extremos.</span>
